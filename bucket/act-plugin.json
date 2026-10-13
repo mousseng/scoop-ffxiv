@@ -1,10 +1,10 @@
 {
-    "version": "3.0.3.1",
+    "version": "3.0.3.3",
     "description": "FFXIV Plugin for Advanced Combat Tracker ",
     "homepage": "https://github.com/ravahn/FFXIV_ACT_Plugin",
     "license": "Unknown",
-    "url": "https://github.com/ravahn/FFXIV_ACT_Plugin/releases/download/3.0.3.1/FFXIV_ACT_Plugin_3.0.3.1.zip",
-    "hash": "9703ccf9f2937fb4840c42b1b82e1d4834f5e81ba9ec80e3c234f54d251525f5",
+    "url": "https://github.com/ravahn/FFXIV_ACT_Plugin/releases/download/3.0.3.3/FFXIV_ACT_Plugin_3.0.3.3.zip",
+    "hash": "8254f003cb8018b7f6c66208400bd3191793d1c4a5cbd839e1331316a9351472",
     "post_install": [
         "New-Item -Force -ItemType Directory -Path \"$env:AppData/Advanced Combat Tracker/Plugins\" | Out-Null",
         "Copy-Item -Path $dir/*.dll -Destination \"$env:AppData/Advanced Combat Tracker/Plugins\""
